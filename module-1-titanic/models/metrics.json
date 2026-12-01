@@ -1,0 +1,59 @@
+{
+  "dataset": "Titanic - Machine Learning from Disaster",
+  "trained_at": "2026-12-01T19:45:14",
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train": 712,
+  "n_test": 179,
+  "feature_cols": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Family_Size",
+    "Is_Alone",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "accuracy": 0.8044692737430168,
+      "precision": 0.7833333333333333,
+      "recall": 0.6811594202898551,
+      "f1": 0.7286821705426356,
+      "roc_auc": 0.8486166007905138,
+      "training_time_sec": 0.0028575000033015385
+    },
+    "decision_tree": {
+      "display_name": "Decision Tree",
+      "accuracy": 0.7821229050279329,
+      "precision": 0.7419354838709677,
+      "recall": 0.6666666666666666,
+      "f1": 0.7022900763358778,
+      "roc_auc": 0.8132411067193676,
+      "training_time_sec": 0.0017519000030006282
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "accuracy": 0.8044692737430168,
+      "precision": 0.7931034482758621,
+      "recall": 0.6666666666666666,
+      "f1": 0.7244094488188977,
+      "roc_auc": 0.8436100131752305,
+      "training_time_sec": 0.25513779999891995
+    },
+    "decision_tree_tuned": {
+      "display_name": "Decision Tree + GridSearch",
+      "accuracy": 0.8044692737430168,
+      "precision": 0.8035714285714286,
+      "recall": 0.6521739130434783,
+      "f1": 0.72,
+      "roc_auc": 0.827536231884058,
+      "training_time_sec": 3.054140300002473
+    }
+  },
+  "best_model": "logistic_regression"
+}
