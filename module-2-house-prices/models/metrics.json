@@ -1,0 +1,94 @@
+{
+  "dataset": "House Prices - Advanced Regression Techniques (Ames Housing)",
+  "trained_at": "2026-12-05T19:07:31",
+  "random_state": 42,
+  "test_size": 0.2,
+  "n_train_original": 1460,
+  "n_train_after_outlier_removal": 1458,
+  "n_test": 292,
+  "n_features": 238,
+  "outliers_removed": 2,
+  "target_transform": "log1p (обратное: expm1)",
+  "models": {
+    "linear_regression": {
+      "display_name": "Linear Regression",
+      "rmse_log": 0.13084399374408254,
+      "mae_log": 0.09187430606576583,
+      "r2_log": 0.8984426970718439,
+      "rmse_real": 22136.70971399962,
+      "mae_real": 15663.491414396032,
+      "training_time_sec": 0.05692080000881106
+    },
+    "ridge": {
+      "display_name": "Ridge",
+      "rmse_log": 0.1290087945722235,
+      "mae_log": 0.0911613402238286,
+      "r2_log": 0.9012715747020885,
+      "rmse_real": 21953.26164828046,
+      "mae_real": 15566.268551245763,
+      "training_time_sec": 0.003487100009806454
+    },
+    "lasso": {
+      "display_name": "Lasso",
+      "rmse_log": 0.12134506097441443,
+      "mae_log": 0.08495468809892408,
+      "r2_log": 0.9126530421148827,
+      "rmse_real": 20970.02217392027,
+      "mae_real": 14580.965733352252,
+      "training_time_sec": 0.1029147999943234
+    },
+    "elasticnet": {
+      "display_name": "ElasticNet",
+      "rmse_log": 0.12133293998525385,
+      "mae_log": 0.0849215359530341,
+      "r2_log": 0.9126704911753327,
+      "rmse_real": 20970.528548740607,
+      "mae_real": 14574.535266404768,
+      "training_time_sec": 0.05866680000326596
+    },
+    "ridgecv": {
+      "display_name": "RidgeCV",
+      "rmse_log": 0.12460702347679965,
+      "mae_log": 0.0875855580524455,
+      "r2_log": 0.9078938520704165,
+      "rmse_real": 21554.449024603757,
+      "mae_real": 15209.911377768447,
+      "training_time_sec": 0.8610023000219371
+    },
+    "lassocv": {
+      "display_name": "LassoCV",
+      "rmse_log": 0.11566066530782142,
+      "mae_log": 0.08157108181046646,
+      "r2_log": 0.9206448808963735,
+      "rmse_real": 19533.519452863442,
+      "mae_real": 13924.104232251815,
+      "training_time_sec": 3.869464399991557
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "rmse_log": 0.14355538442090665,
+      "mae_log": 0.09568555969364269,
+      "r2_log": 0.8777517788088718,
+      "rmse_real": 24820.653497398052,
+      "mae_real": 16541.33045195977,
+      "training_time_sec": 4.207846499979496
+    },
+    "gradient_boosting": {
+      "display_name": "Gradient Boosting",
+      "rmse_log": 0.1315691231014497,
+      "mae_log": 0.09000637611786105,
+      "r2_log": 0.897313929294067,
+      "rmse_real": 21592.65574119763,
+      "mae_real": 15405.54330996459,
+      "training_time_sec": 3.4327046999824233
+    }
+  },
+  "lasso_selection": {
+    "alpha": 0.003888155180308085,
+    "n_features_total": 238,
+    "n_features_kept": 90,
+    "n_features_dropped": 148
+  },
+  "best_model": "LassoCV",
+  "best_r2": 0.9206448808963735
+}
